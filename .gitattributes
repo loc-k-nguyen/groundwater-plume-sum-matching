@@ -1,0 +1,3 @@
+# Keep released bytes identical on every platform.
+* -text
+*.png binary

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or these summaries, please cite the associated paper."
+type: software
+title: "Oracle sum matching in groundwater surrogates: evaluation code and summaries"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Loc K."
+    orcid: "https://orcid.org/0000-0003-0561-6659"
+repository-code: "https://github.com/loc-k-nguyen/groundwater-plume-sum-matching"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+abstract: "Evaluator, synthetic example and seed-level summaries for an audit of post hoc multiplicative matching of groundwater-surrogate concentration fields to a supplied concentration sum. Both prediction arms share one log floor, infeasible zero-sum corrections are flagged, and log-SSIM is decomposed into luminance and contrast-structure contributions."
+keywords:
+  - groundwater contaminant transport
+  - surrogate modelling
+  - evaluation
+  - structural similarity
+  - reproducible research
+preferred-citation:
+  type: conference-paper
+  title: "Oracle Sum Matching in Groundwater Surrogates: Log-SSIM and Plume-Overlap Trade-Offs"
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Loc K."
+      orcid: "https://orcid.org/0000-0003-0561-6659"
+    - family-names: "Sarris"
+      given-names: "Theo S."
+    - family-names: "Nguyen"
+      given-names: "Binh P."
+      orcid: "https://orcid.org/0000-0001-6203-6664"
+  conference:
+    name: "11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027)"
+  year: 2027
+  notes: "Accepted; in press."
